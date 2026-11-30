@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pathfinding Visualizer</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <header>
+    <h1>Pathfinding Visualizer</h1>
+    <div class="controls">
+      <select id="algo">
+        <option value="astar">A* search</option>
+        <option value="dijkstra">Dijkstra</option>
+        <option value="bfs">Breadth-first search</option>
+        <option value="greedy">Greedy best-first</option>
+      </select>
+      <select id="tool">
+        <option value="wall">Draw walls</option>
+        <option value="weight">Draw weights (cost 5)</option>
+        <option value="erase">Erase</option>
+      </select>
+      <button id="run" class="primary">Visualize</button>
+      <button id="maze">Generate maze</button>
+      <button id="clear">Clear</button>
+      <label>Speed <input id="speed" type="range" min="1" max="60" value="25"></label>
+    </div>
+  </header>
+  <main>
+    <div id="grid" aria-label="grid"></div>
+    <p id="stats">Drag the green start or red goal. Click and drag to draw walls.</p>
+  </main>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

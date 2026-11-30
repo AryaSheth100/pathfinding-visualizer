@@ -1,0 +1,11 @@
+{
+  "name": "pathfinding-visualizer",
+  "version": "1.0.0",
+  "description": "Interactive visualizer for A*, Dijkstra, BFS and greedy best-first search",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "npx serve ."
+  },
+  "license": "MIT"
+}
